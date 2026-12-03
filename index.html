@@ -351,6 +351,28 @@
       gap: 12px;
     }
 
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(6px);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -1336,6 +1358,7 @@
             <a href="#diplomata">Διπλώματα</a>
             <ul>
               <li><a href="diploma-autokinitou.html">Δίπλωμα Αυτοκινήτου</a></li>
+              <li><a href="odigisi-apo-17-eton.html">Οδήγηση από 17 ετών</a></li>
               <li><a href="diploma-automato.html">Δίπλωμα με Αυτόματο (Προσεχώς)</a></li>
               <li><a href="diplomata-motosykletas.html">Μοτοσυκλέτες &amp; Κωδικός 121</a></li>
               <li><a href="diplomata-fortigon.html">Διπλώματα Φορτηγών</a></li>
@@ -1379,10 +1402,15 @@
 
     <div class="wrap">
       <h1>Μαθαίνεις να οδηγείς σωστά. Χωρίς άγχος.</h1>
-      <p>Ολοκληρωμένη εκπαίδευση για αυτοκίνητο, μοτοσυκλέτα, φορτηγό και λεωφορείο στην Καλλιθέα (και αυτόματο προσεχώς).</p>
+      <p>Ήσυχοι εκπαιδευτές, σταθερό πρόγραμμα και μαθήματα στους πραγματικούς δρόμους της Καλλιθέας — όχι μόνο σε πίστα.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#contact">Επικοινωνήστε μαζί μας</a>
         <a class="btn btn-ghost" href="tel:2110088403">📞 211 0088403</a>
+      </div>
+      <div class="hero-trust" aria-label="Αξίες σχολής">
+        <span class="hero-pill">✓ Υπεύθυνα</span>
+        <span class="hero-pill">✓ Γρήγορα</span>
+        <span class="hero-pill">✓ Οικονομικά</span>
       </div>
     </div>
   </div>
@@ -1486,6 +1514,19 @@
           </div>
           <h3>Διπλώματα Λεωφορείων</h3>
           <p>Επαγγελματικές άδειες οδήγησης λεωφορείων (Κατηγορία Δ&apos; / D) και Π.Ε.Ι. μεταφοράς επιβατών για τουριστικά &amp; αστικά λεωφορεία.</p>
+        </article>
+
+        <!-- Card 6: Accompanied Driving from 17 -->
+        <article class="editorial-card">
+          <div class="card-thumb">
+            <img
+              src="driveon-assets/hero_driving.jpg"
+              alt="Οδήγηση από 17 ετών Συνοδευόμενη Οδήγηση Ν. 4850/2021 - Drive On Καλλιθέα"
+            />
+            <a class="badge-more" href="odigisi-apo-17-eton.html">ΠΕΡΙΣΣΟΤΕΡΑ</a>
+          </div>
+          <h3>Οδήγηση από 17 ετών</h3>
+          <p>Συνοδευόμενη οδήγηση (Ν. 4850/2021) με γονική συναίνεση και έμπειρο συνοδό — στα 18 μετατρέπεται αυτόματα σε κανονικό δίπλωμα χωρίς νέες εξετάσεις.</p>
         </article>
       </div>
     </div>
@@ -1686,6 +1727,7 @@
             <label class="field-label" for="fService">Υπηρεσία / Δίπλωμα</label>
             <select id="fService" name="service">
               <option value="Δίπλωμα Αυτοκινήτου (Χειροκίνητο)">Δίπλωμα Αυτοκινήτου (Χειροκίνητο)</option>
+              <option value="Οδήγηση από 17 ετών (Συνοδευόμενη)">Οδήγηση από 17 ετών (Συνοδευόμενη)</option>
               <option value="Δίπλωμα με Αυτόματο (Προσεχώς)">Δίπλωμα με Αυτόματο (Προσεχώς)</option>
               <option value="Διπλώματα Φορτηγών (Γ', ΓΕ', Π.Ε.Ι.)">Διπλώματα Φορτηγών (Γ&apos;, ΓΕ&apos;, Π.Ε.Ι.)</option>
               <option value="Διπλώματα Λεωφορείων (Δ', Π.Ε.Ι.)">Διπλώματα Λεωφορείων (Δ&apos;, Π.Ε.Ι.)</option>
